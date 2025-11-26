@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Listing - Week 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="products">
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Product Listing</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Portfolio</a></li>
+        <li><a href="todo.html">To-Do App</a></li>
+        <li><a href="products.html">Products</a></li>
+      </ul>
+    </nav>
+    <div class="hero small-hero">
+      <h1>Product Listing with Filters & Sorting</h1>
+      <p>Filter by category & price, and sort products using JavaScript.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Product Catalog</h2>
+
+      <div class="filters">
+        <div class="filter-group">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="laptop">Laptop</option>
+            <option value="phone">Phone</option>
+            <option value="accessory">Accessory</option>
+            <option value="tablet">Tablet</option>
+            <option value="monitor">Monitor</option>
+            <option value="watch">Watch</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="priceFilter">Max Price</label>
+          <select id="priceFilter">
+            <option value="0">No limit</option>
+            <option value="30000">₹30,000</option>
+            <option value="50000">₹50,000</option>
+            <option value="80000">₹80,000</option>
+            <option value="100000">₹1,00,000</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sortBy">Sort By</label>
+          <select id="sortBy">
+            <option value="none">None</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Rating: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productGrid" class="products-grid">
+        <!-- Products will be rendered here by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Week 4 • Product Listing with Filter & Sort</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App with Local Storage - Week 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="todo">
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">To-Do App</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Portfolio</a></li>
+        <li><a href="todo.html">To-Do App</a></li>
+        <li><a href="products.html">Products</a></li>
+      </ul>
+    </nav>
+    <div class="hero small-hero">
+      <h1>To-Do / Notes with Local Storage</h1>
+      <p>All your tasks are saved in the browser and stay even after refresh.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>My Tasks</h2>
+      <p>Add tasks, mark them as completed or delete them. Data is stored using <code>localStorage</code>.</p>
+
+      <div class="todo-container">
+        <div class="todo-inputs">
+          <input type="text" id="todoInput" placeholder="Enter a new task or note" />
+          <button id="addTodoBtn" class="btn">Add Task</button>
+        </div>
+        <ul id="todoList" class="todo-list">
+          <!-- Tasks from localStorage will be loaded here -->
+        </ul>
+        <button id="clearCompletedBtn" class="btn secondary-btn">Clear Completed</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Week 4 • To-Do App with Local Storage</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
